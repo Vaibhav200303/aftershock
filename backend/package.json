@@ -6,7 +6,7 @@
     "start": "node src/server.mjs",
     "stub": "PROVIDER=stub node src/server.mjs",
     "check-brain": "node scripts/check-brain.mjs",
-    "test": "node --test tests/academy.test.mjs"
+    "test": "node --test tests/academy.test.mjs tests/tunables.test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.127.0",
