@@ -193,8 +193,9 @@ never appears in the command line.
 
 ## Tests and checks
 
-The project has no unit-test suite. It is checked with scripts that run against the real
-chain and real providers:
+After installing the backend dependencies, run `npm --prefix backend test` from the
+repository root to check island memory, persistence and tunable resets. These tests
+run without a Solana validator or live provider keys.
 
 | Command | What it checks | Needs |
 | --- | --- | --- |
